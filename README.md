@@ -59,3 +59,7 @@ browser's own decoder and PNG encoder.
 
 Every push to `main` builds the site and publishes it to GitHub Pages through
 `.github/workflows/deploy.yml`. Built files are not committed.
+
+## License
+
+[MIT](LICENSE)
